@@ -1,0 +1,29 @@
+{
+  "name": "restaurant_page",
+  "version": "1.0.0",
+  "description": "A restaurant page, created using webpack modularization, but also a good test of my current skills",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/danieljamesbusby-create/Restaurant_Page.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/danieljamesbusby-create/Restaurant_Page/issues"
+  },
+  "homepage": "https://github.com/danieljamesbusby-create/Restaurant_Page#readme",
+  "devDependencies": {
+    "css-loader": "^7.1.4",
+    "html-loader": "^5.1.0",
+    "html-webpack-plugin": "^5.6.7",
+    "style-loader": "^4.0.0",
+    "webpack": "^5.108.4",
+    "webpack-cli": "^7.2.1",
+    "webpack-dev-server": "^6.0.0"
+  }
+}
